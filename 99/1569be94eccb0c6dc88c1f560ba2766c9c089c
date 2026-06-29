@@ -1,0 +1,27 @@
+server.py
+  s_432307a330216f::t_cdf5fdf362ca6b 8-9
+  s_432307a330216f::t_7ba5ea0988e09e 98-100,105
+  s_432307a330216f::t_47fbdbad5512a0 91-97
+  s_432307a330216f::t_852ea78094dc57 104
+  s_432307a330216f::t_7c4a95dfb86643 76-77,79-80
+tests/test_core.py
+  s_432307a330216f::t_510e0c1837f8a0 38,40-43
+.env.example
+  s_432307a330216f::t_993ac3d5ea7a50 7-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "991569be94eccb0c6dc88c1f560ba2766c9c089c",
+  "prompts": {},
+  "sessions": {
+    "s_432307a330216f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c2a419d3-7198-41d9-9759-81b05f88eaf2",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Petr Rohan <petr.a.rohan@gmail.com>"
+    }
+  }
+}
